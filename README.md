@@ -1,6 +1,6 @@
 # 🍽️ QuickBite
 
-A food ordering web app with a **Next.js** frontend and a **FastAPI** backend.
+
 
 ## Features
 
